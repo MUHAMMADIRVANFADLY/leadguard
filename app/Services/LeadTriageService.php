@@ -158,7 +158,7 @@ PROMPT;
     {
         $haystack = Str::lower($lead->service_type.' '.$lead->message);
 
-        $highKeywords = ['urgent', 'asap', 'today', 'immediately', 'emergency', 'besok', 'hari ini', 'segera', 'cepat', 'rusak', 'broken', 'fleet', 'grosir', 'bulk', '10 ', '4 velg', 'set'];
+        $highKeywords = ['urgent', 'asap', 'today', 'tomorrow', 'the next day', 'this week', 'immediately', 'emergency', 'besok', 'hari ini', 'minggu ini', 'segera', 'cepat', 'rusak', 'broken', 'fleet', 'grosir', 'bulk', '10 ', '4 velg', 'set'];
         $lowKeywords = ['just asking', 'curious', 'tanya dulu', 'nanti', 'next month', 'bulan depan', 'compare'];
 
         $urgency = 'medium';
