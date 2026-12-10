@@ -1,5 +1,8 @@
 # LeadGuard — Speed-to-Lead & Automated Invoice Guard
 
+- **Live Demo:** https://leadguard-app.onrender.com/ *(hosted on Render Free Tier + TiDB Cloud — allow ~30s on cold start)*
+- **67s Video Walkthrough:** https://drive.google.com/file/d/1V4Z7bERgzsxbkqxTWKqLNTiNw73IWAa5/view?usp=drive_link
+
 **LeadGuard** is a revenue-protection and workflow automation backend built with **Laravel 12 (PHP 8.2), MySQL/TiDB-compatible schemas, Database Queues, HMAC Webhooks, and AI Triage (with deterministic fallback)**.
 
 It solves two measurable SMB revenue leaks:
